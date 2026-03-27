@@ -16,7 +16,7 @@ The analysis pipeline has two stages:
 1. **Permutation null baseline** — establishes the expected novelty rate at each point in a collector's sequence by shuffling type labels.
 2. **Bayesian GP logistic regression** — fits a time-varying deviation from the null using a Hilbert-space Gaussian process approximation (PyMC), yielding a posterior trajectory of exploration/exploitation bias over time.
 
-The method is applied to eight collectors from the VVB (Volks Vertellers en Verhalenbank) Dutch folklore archive.
+The method is applied to eight collectors from the Dutch Folktale Database.
 
 ## Requirements
 
