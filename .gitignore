@@ -1,0 +1,24 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Large data files (not needed for reproduction)
+data/dfd.csv
+data/omeka_all_records.json
+data/omeka_all_records_new.json
+data/vvb-collectors-60-70.csv
+
+# Working files
+*.tex
+*.diff
+.DS_Store
+CLAUDE.md
+scratch/
+src/analysis-bak.py
